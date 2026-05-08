@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Shell
+    x:Class="PandaNote.AppShell"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:local="clr-namespace:PandaNote.Views"
+    Shell.FlyoutBehavior="Disabled"
+    Title="PandaNote">
+
+    <TabBar>
+        <ShellContent
+        Title="📝 Notes"
+        ContentTemplate="{DataTemplate local:AllNotesPage}"/>
+        <!--Icon="{OnPlatform 'note.jpg' ,iOS='message-solid.sgv' , MacCatalyst='message-solid.sgv'}" />-->
+
+            <ShellContent
+            Title=" ℹ️ About"
+            ContentTemplate="{DataTemplate local:AboutPage}"/>
+            <!-- Icon="{OnPlatform 'info_chat.jpg' ,iOS='circle-info-solid.svg' , MacCatalyst='circle-info-solid.svg'}" />-->
+
+    </TabBar>
+    
+</Shell>
